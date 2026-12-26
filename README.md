@@ -1,92 +1,129 @@
-<div align="center">
+#  NATURAL LANGUAGE PROCESSING
 
-# Natural Language Processing
+### Exploring the Intelligence Behind Human Language
 
-### DSA0302 · Artificial Intelligence & Machine Learning
-
-**Understanding language through computation.**
-
-<br>
-
-<img src="https://img.shields.io/badge/COURSE-NLP-6C63FF?style=flat-square" />
-<img src="https://img.shields.io/badge/LANGUAGE-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/STATUS-Ongoing-E3A008?style=flat-square" />
-
-<br><br>
-
-*A collection of coursework, practical implementations, experiments and assignments completed throughout the semester.*
-
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/COURSE-NLP-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/COURSE%20CODE-DSA0302-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-orange?style=for-the-badge" />
+</p>
 
 ---
 
-## 01. Overview
+##  Course Information
 
-This repository serves as my working space for **Natural Language Processing (NLP)** coursework.
+| Detail             | Information                                           |
+| ------------------ | ----------------------------------------------------- |
+| Course Name        | Natural Language Processing                           |
+| Course Code        | DSA0302                                               |
+| Academic Programme | B.Tech – Artificial Intelligence and Machine Learning |
+| Repository Type    | Academic Coursework                                   |
+| Academic Year      | 2026–2027                                             |
 
-It documents the programs I write, concepts I explore and assignments I complete during the semester. The work is organised by task so that individual implementations and their outputs can be easily accessed and reviewed.
+##  About This Repository
 
-Each activity is maintained in its respective directory with relevant source files and execution results.
+Welcome to my Natural Language Processing (NLP) academic repository.
 
-## 02. Repository Navigation
+This repository serves as a collection of my coursework, programming assignments, practical implementations, experiments and learning activities throughout the semester.
 
-| Directory | Contents |
-|:---|:---|
-| `Assignments/` | Subject assignments and submissions |
-| `Practical-Tasks/` | Python programs and NLP implementations |
-| `Session-Activities/` | Classroom and session-wise exercises |
-| `Output-Screenshots/` | Program outputs and execution evidence |
-| `Resources/` | Reference materials and learning resources |
+Natural Language Processing is a branch of Artificial Intelligence that enables computers to understand, interpret and process human language.
 
-## 03. Practical Exploration
+The objective of this repository is to develop practical knowledge of NLP techniques and understand how language-based intelligent systems are developed.
 
-The following areas represent the practical topics explored as part of the course.
+## 🎯 Learning Objectives
 
-| Area | Concepts |
-|:---|:---|
-| Text Processing | Text cleaning and normalization |
-| Regular Expressions | Pattern matching and text extraction |
-| Tokenization | Sentence and word tokenization |
-| Word Normalization | Stemming and lemmatization |
-| Linguistic Analysis | Part-of-Speech tagging |
-| Information Extraction | Named Entity Recognition |
+- Understand fundamental NLP concepts and applications.
+- Perform text preprocessing and normalization.
+- Implement tokenization, stemming and lemmatization.
+- Explore regular expressions and text extraction.
+- Understand Part-of-Speech tagging.
+- Perform Named Entity Recognition.
+- Explore text classification and sentiment analysis.
+- Understand language models and modern NLP applications.
 
-*Individual implementations will be added as the corresponding coursework is completed.*
+##  Technologies & Tools
 
-## 04. Development Environment
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLTK-154f3c?style=flat" />
+  <img src="https://img.shields.io/badge/Regex-Text%20Processing-blue?style=flat" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white" />
+</p>
 
-| Component | Tools |
-|:---|:---|
-| Programming Language | Python |
-| Code Editor / IDE | PyCharm |
-| NLP Library | NLTK (when required) |
-| Text Processing | Python Regular Expressions |
-| Version Control | Git & GitHub |
+## 📂 Repository Structure
 
-## 05. Coursework Log
+```text
+Natural-Language-Processing/
+│
+├── README.md
+│
+├── Assignments/
+│   ├── Assignment-1/
+│   ├── Assignment-2/
+│   └── Assignment-3/
+│
+├── Practical-Implementations/
+│   ├── Regular-Expressions/
+│   ├── Tokenization/
+│   ├── Stemming/
+│   ├── Lemmatization/
+│   └── Text-Preprocessing/
+│
+├── Session-Wise-Tasks/
+│
+├── Output-Screenshots/
+│
+├── Experiments/
+│
+└── Resources/
+```
 
-A record of assignments and practical activities completed during the semester.
+##  Practical Implementations
 
-| No. | Activity | Completion |
-|:---:|:---|:---:|
-| 01 | Assignments | Updating |
-| 02 | Practical Exercises | Updating |
-| 03 | Session-wise Activities | Updating |
+This section documents the NLP techniques implemented during the course.
 
-## 06. Learning Notes
+| No. | Experiment               | Status      |
+| --- | ------------------------ | ----------- |
+| 01  | Regular Expressions      | In Progress |
+| 02  | Text Tokenization        | Upcoming    |
+| 03  | Stemming                 | Upcoming    |
+| 04  | Lemmatization            | Upcoming    |
+| 05  | Text Preprocessing       | Upcoming    |
+| 06  | POS Tagging              | Upcoming    |
+| 07  | Named Entity Recognition | Upcoming    |
 
-This section will contain short observations, implementation details and important concepts learned while completing the coursework.
+##  Assignments & Coursework
 
-The intention is to document not only the final programs but also the practical understanding developed through experimentation.
+All subject assignments, classroom activities and practical exercises will be organised here.
+
+Each assignment will include the required source code, relevant documentation and output screenshots wherever applicable.
+
+## 📸 Results & Outputs
+
+Screenshots and execution results will be maintained to demonstrate the successful implementation of NLP techniques.
+
+## 💡 Key Learning Areas
+
+- Text Mining
+- Language Processing
+- Information Extraction
+- Linguistic Analysis
+- Natural Language Understanding
+- Text Classification
+- AI-Based Language Applications
+
+## 📈 Academic Progress
+
+This repository will evolve throughout the semester as new concepts, assignments and practical implementations are completed.
+
+## 👨‍💻 About the Author
+
+B.Tech Artificial Intelligence and Machine Learning student exploring Natural Language Processing, Machine Learning and intelligent AI applications.
 
 ---
 
-<div align="center">
-
-**NATURAL LANGUAGE PROCESSING**
-
-*Learn · Implement · Experiment · Improve*
-
-B.Tech · Artificial Intelligence & Machine Learning
-
-</div>
+<p align="center">
+  <b>Understanding Language. Building Intelligence.</b>
+  <br>
+  Natural Language Processing | Academic Portfolio
+</p>
