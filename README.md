@@ -2,7 +2,11 @@
 
 ### Exploring the Intelligence Behind Human Language
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/COURSE-NLP-blueviolet?style=for-the-badge](https://img.shields.io/badge/COURSE-NLP-blueviolet?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/COURSE%20CODE-DSA0302-blue?style=for-the-badge](https://img.shields.io/badge/COURSE%20CODE-DSA0302-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/STATUS-IN%20PROGRESS-orange?style=for-the-badge](https://img.shields.io/badge/STATUS-IN%20PROGRESS-orange?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/COURSE-NLP-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/COURSE%20CODE-DSA0302-blue?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/STATUS-IN%20PROGRESS-orange?style=for-the-badge" />
+</p>
 
 ---
 
@@ -39,7 +43,12 @@ The objective of this repository is to develop practical knowledge of NLP techni
 
 ## 🛠️ Technologies & Tools
 
-\<p>   \<img src="[https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=flat\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/NLTK-154f3c?style=flat](https://img.shields.io/badge/NLTK-154f3c?style=flat)" />   \<img src="[https://img.shields.io/badge/Regex-Text%20Processing-blue?style=flat](https://img.shields.io/badge/Regex-Text%20Processing-blue?style=flat)" />   \<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat\&logo=googlecolab\&logoColor=white)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/NLTK-154f3c?style=flat" />
+  <img src="https://img.shields.io/badge/Regex-Text%20Processing-blue?style=flat" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white" />
+</p>
 
 ## 📂 Repository Structure
 
@@ -113,8 +122,8 @@ B.Tech Artificial Intelligence and Machine Learning student exploring Natural La
 
 ---
 
-\<p align="center">
-&#x20; \<b>Understanding Language. Building Intelligence.\</b>
-&#x20; \<br>
-&#x20; Natural Language Processing | Academic Portfolio
-\</p>
+<p align="center">
+  <b>Understanding Language. Building Intelligence.</b>
+  <br>
+  Natural Language Processing | Academic Portfolio
+</p>
